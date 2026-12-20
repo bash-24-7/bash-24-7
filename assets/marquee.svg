@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Thanks for visiting — open to freelance and learning opportunities">
+  <rect x="0" y="0" width="1200" height="64" fill="#430A5D"/>
+  <rect x="0" y="0" width="1200" height="64" fill="none" stroke="#8C6A5D" stroke-width="2"/>
+  <!-- SMIL scroll: text moves left, looped (GitHub renders declarative SVG animation) -->
+  <g font-family="Verdana, Geneva, sans-serif" font-size="21" fill="#EEE4B1">
+    <text x="0" y="41">
+      Thanks for visiting &#160;&#183;&#160; Open to freelance &amp; learning opportunities &#160;&#183;&#160; BSc CSE, Institute of Science and Technology &#160;&#183;&#160; Dhaka, Bangladesh &#160;&#183;&#160;&#160;
+      <animateTransform attributeName="transform" type="translate" from="1200" to="-1900" dur="22s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
