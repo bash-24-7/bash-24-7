@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="A personal note from Israk Hossain Emon">
-  <!-- cream sticky note on transparent background, slight tilt like the portfolio paper notes -->
   <rect x="0" y="0" width="900" height="240" fill="none"/>
   <g transform="rotate(-1.2 450 120)">
     <rect x="60" y="26" width="780" height="188" rx="6" fill="#EEE4B1"/>
-    <!-- washi tape strip -->
     <rect x="382" y="10" width="136" height="34" fill="#8C6A5D" opacity="0.85" transform="rotate(-3 450 27)"/>
-    <text x="450" y="96" text-anchor="middle" font-family="'Segoe Script', 'Comic Sans MS', cursive" font-size="34" fill="#430A5D">Hi, I&#8217;m Emon &#8212; I build websites, edit video,</text>
-    <text x="450" y="146" text-anchor="middle" font-family="'Segoe Script', 'Comic Sans MS', cursive" font-size="34" fill="#430A5D">and I&#8217;m learning to protect systems online.</text>
+    <text x="450" y="96" text-anchor="middle" font-family="'Segoe Script', 'Comic Sans MS', cursive" font-size="34" fill="#430A5D">Hi, I'm Emon. I build websites, edit video,</text>
+    <text x="450" y="146" text-anchor="middle" font-family="'Segoe Script', 'Comic Sans MS', cursive" font-size="34" fill="#430A5D">and I'm learning to protect systems online.</text>
     <text x="450" y="192" text-anchor="middle" font-family="'Segoe Script', 'Comic Sans MS', cursive" font-size="26" fill="#5F374B">Thanks for stopping by my profile!</text>
   </g>
 </svg>

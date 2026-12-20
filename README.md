@@ -1,69 +1,57 @@
-<!--
-  ═══════════════════════════════════════════════════════════════════
-  Israk Hossain Emon — GitHub profile README  (@bash-24-7)
-  Structure inspired by BrunnerLivio's profile: custom banner image,
-  personal note, quick-links table, guestbook, scrolling footer.
-  Colours match the portfolio: plum #430A5D · mauve #5F374B ·
-  clay #8C6A5D · cream #EEE4B1.
-  HOW TO PUBLISH: see SETUP.md in this folder (don't push SETUP.md).
-  ═══════════════════════════════════════════════════════════════════
--->
-
 <p align="center">
-  <img src="assets/header.svg" alt="Israk Hossain Emon — CSE Student · Future Ethical Hacker · Dhaka, Bangladesh" width="100%">
+  <img src="assets/header.svg" alt="Israk Hossain Emon, CSE student and future ethical hacker from Dhaka, Bangladesh" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/personal-note.svg" alt="Hi, I'm Emon — I build websites, edit video, and I'm learning to protect systems online. Thanks for stopping by my profile!" width="640">
+  <img src="assets/personal-note.svg" alt="Hi, I'm Emon. I build websites, edit video, and I'm learning to protect systems online. Thanks for stopping by my profile!" width="640">
 </p>
 
-<!-- quick links, two-column table (BrunnerLivio-style) -->
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <strong>🌐 <a href="https://israk.me">Visit my portfolio</a></strong><br>
-      <sub>Projects, experience &amp; contact — everything in one place</sub>
+      <a href="https://israk.me">Visit my portfolio</a><br>
+      <sub>Projects, experience and contact, all in one place</sub>
     </td>
     <td align="center" width="50%">
-      <strong>💼 <a href="https://www.linkedin.com/in/israkhossain">Connect on LinkedIn</a></strong><br>
-      <sub>Professional profile &amp; work updates</sub>
+      <a href="https://www.linkedin.com/in/israkhossain">Connect on LinkedIn</a><br>
+      <sub>My professional profile and work updates</sub>
     </td>
   </tr>
 </table>
 
 <br>
 
-## 👋 About me
+## About me
 
 ```yaml
 name:       Israk Hossain Emon
 handle:     "@bash-24-7"
-location:   Dhaka, Bangladesh 📍
+location:   Dhaka, Bangladesh
 education:  BSc in Computer Science & Engineering
             Institute of Science and Technology (running)
-focus:      Building websites · Cyber security (learning)
-learning:   Rust 🦀 · Cyber Security 🛡️
-languages:  Bangla · English · Hindi · German (learning) 🇩🇪
-open_to:    Freelance & learning opportunities
+focus:      Building websites, cyber security (learning)
+learning:   Rust, Cyber Security
+languages:  Bangla, English, Hindi, German (learning)
+open_to:    Freelance and learning opportunities
 ```
 
-> BSc CSE student who builds websites, edits video, runs Facebook ads — and is learning cyber security, because in the future I want to build a career **protecting systems and people online**.
+> I am studying CSE at IST in Dhaka. Outside class I build websites, do some video editing, and run Facebook ads now and then. Lately I have been learning cyber security too, because that is the field I want to work in one day. Keeping systems and people safe online sounds like work worth doing.
 
 <br>
 
-## 🧰 Tech stack
+## Tech stack
 
-**Programming**
+Programming:
 
 <p>
   <img src="https://img.shields.io/badge/C-430A5D?style=for-the-badge&logo=c&logoColor=EEE4B1" alt="C">
   <img src="https://img.shields.io/badge/C%2B%2B-430A5D?style=for-the-badge&logo=cplusplus&logoColor=EEE4B1" alt="C++">
   <img src="https://img.shields.io/badge/Python-430A5D?style=for-the-badge&logo=python&logoColor=EEE4B1" alt="Python">
-  <img src="https://img.shields.io/badge/Rust%20(learning)-5F374B?style=for-the-badge&logo=rust&logoColor=EEE4B1" alt="Rust — learning">
-  <img src="https://img.shields.io/badge/Cyber%20Security%20(learning)-5F374B?style=for-the-badge&logo=gnuprivacyguard&logoColor=EEE4B1" alt="Cyber Security — learning">
+  <img src="https://img.shields.io/badge/Rust%20(learning)-5F374B?style=for-the-badge&logo=rust&logoColor=EEE4B1" alt="Rust, learning">
+  <img src="https://img.shields.io/badge/Cyber%20Security%20(learning)-5F374B?style=for-the-badge&logo=gnuprivacyguard&logoColor=EEE4B1" alt="Cyber Security, learning">
 </p>
 
-**Web**
+Web:
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-430A5D?style=for-the-badge&logo=html5&logoColor=EEE4B1" alt="HTML5">
@@ -73,7 +61,7 @@ open_to:    Freelance & learning opportunities
   <img src="https://img.shields.io/badge/Next.js-430A5D?style=for-the-badge&logo=nextdotjs&logoColor=EEE4B1" alt="Next.js">
 </p>
 
-**Tools &amp; workflow**
+Tools I use:
 
 <p>
   <img src="https://img.shields.io/badge/Git-430A5D?style=for-the-badge&logo=git&logoColor=EEE4B1" alt="Git">
@@ -86,24 +74,24 @@ open_to:    Freelance & learning opportunities
 
 <br>
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[Social Zero](https://github.com/bash-24-7/Socialaizero)** | Zero-budget social-media research system for a tech news niche — captures posts, filters them, researches topics and prepares review-ready content. *Nothing is ever published automatically.* | Python |
-| **[Seletica](https://github.com/bash-24-7/seletica-0)** | Brand website for Seletica — a clean, professional web presence built and presented properly online. | TypeScript · Next.js · Website |
-| **[My Portfolio](https://israk.me)** | Personal portfolio — this is where my projects and experience live in one place. Source code: [`bash-24-7.github.io`](https://github.com/bash-24-7/bash-24-7.github.io) | HTML · CSS · JavaScript |
+| [Social Zero](https://github.com/bash-24-7/Socialaizero) | A zero-budget social media research system for tech news. It captures posts, filters them, looks into topics, then prepares content for review. Nothing gets published on its own. | Python |
+| [Seletica](https://github.com/bash-24-7/seletica-0) | A brand website I built for Seletica, meant to give the brand a clean and proper home online. | TypeScript, Next.js |
+| [My Portfolio](https://israk.me) | My personal website, where I keep my projects and experience together. The source is in [bash-24-7.github.io](https://github.com/bash-24-7/bash-24-7.github.io). | HTML, CSS, JavaScript |
 
-**Also building**
+Other things I have been working on:
 
-- 🔧 **Smart University Attendance System** — making attendance smarter and easier to track for students and teachers *(ongoing)*
-- 🧾 **Cipt-A, Receipt Scanner & Expiry Tracker** — scan receipts, track expiry dates, get notified before items expire *(ongoing)*
-- 📰 **Randomly Wired** — automated tech-news publishing *(completed)*
-- 🎬 **DIY DaVinci Resolve Color-Grading Control Panel** — a self-built panel for faster, tactile color grading *(completed)*
+- Smart University Attendance System: attendance tracking that is easier for both students and teachers (ongoing)
+- Cipt-A, a receipt scanner and expiry tracker. You scan receipts, it keeps track of expiry dates, and it warns you before things go bad (ongoing)
+- Randomly Wired: a small automated tech news publishing project (done)
+- A DIY control panel for DaVinci Resolve color grading that I built myself so editing feels faster and more hands-on (done)
 
 <br>
 
-## 📊 GitHub activity
+## GitHub activity
 
 <p align="center">
   <a href="https://github.com/bash-24-7?tab=followers"><img src="https://img.shields.io/github/followers/bash-24-7?style=for-the-badge&logo=github&logoColor=EEE4B1&label=Followers&color=430A5D" alt="GitHub followers"></a>
@@ -121,7 +109,7 @@ open_to:    Freelance & learning opportunities
 
 <br>
 
-## 💼 Experience snapshot
+## Experience
 
 | Role | Where | Period |
 | :--- | :--- | :--- |
@@ -129,23 +117,23 @@ open_to:    Freelance & learning opportunities
 | Video Editor & Facebook Ads Runner | Freelance / contract work | 2 months |
 | Sales Manager | Home Decor Furniture, Dhaka | 6 months |
 
-🎓 **Education:** BSc in CSE — Institute of Science and Technology *(running)* · HSC, Parbatipur Govt. College (2019–2020) · SSC, Janankur Pilot Model High School (2017–2018)
+Education: BSc in CSE at the Institute of Science and Technology (still running). Before that I did my HSC at Parbatipur Govt. College, from 2019 to 2020, and SSC at Janankur Pilot Model High School, from 2017 to 2018.
 
 <br>
 
-## 📝 Guestbook
+## Guestbook
 
-Stopped by? Leave a note — it makes my day. 👇
+Stopped by? Leave a note. It makes my day.
 
-**[Sign the guestbook →](https://github.com/bash-24-7/bash-24-7/issues/new?title=Guestbook%3A+hello+from+%5Byour+name%5D&body=Just+stopped+by+your+profile.+Nice+work!+%F0%9F%91%8B)**
+[Sign the guestbook](https://github.com/bash-24-7/bash-24-7/issues/new?title=Guestbook%3A+hello+from+%5Byour+name%5D&body=Just+stopped+by+your+profile.+Nice+work!)
 
 | Name | Message |
 | :--- | :--- |
-| *Be the first to sign!* | Open the guestbook link above and say hello — your note will appear as an issue here. |
+| *Be the first to sign!* | Open the guestbook link above, say hello, and your note will show up here as an issue. |
 
 <br>
 
-## 📫 Connect with me
+## Connect with me
 
 <p align="center">
   <a href="https://israk.me"><img src="https://img.shields.io/badge/Portfolio-israk.me-430A5D?style=for-the-badge&logo=globe&logoColor=EEE4B1" alt="Portfolio"></a>
