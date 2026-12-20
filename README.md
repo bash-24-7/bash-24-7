@@ -90,7 +90,7 @@ open_to:    Freelance & learning opportunities
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[SocialAI Zero](https://github.com/bash-24-7/Socialaizero)** | Zero-budget social-media research & content-generation system for a tech/AI news niche — captures posts, filters, researches and generates review-ready content. *Nothing is ever published automatically.* | Python · Automation |
+| **[Social Zero](https://github.com/bash-24-7/Socialaizero)** | Zero-budget social-media research system for a tech news niche — captures posts, filters them, researches topics and prepares review-ready content. *Nothing is ever published automatically.* | Python |
 | **[Seletica](https://github.com/bash-24-7/seletica-0)** | Brand website for Seletica — a clean, professional web presence built and presented properly online. | TypeScript · Next.js · Website |
 | **[My Portfolio](https://israk.me)** | Personal portfolio — this is where my projects and experience live in one place. Source code: [`bash-24-7.github.io`](https://github.com/bash-24-7/bash-24-7.github.io) | HTML · CSS · JavaScript |
 
@@ -125,7 +125,7 @@ open_to:    Freelance & learning opportunities
 
 | Role | Where | Period |
 | :--- | :--- | :--- |
-| Website Building (personal projects) | Vibe coding — websites combining modern tools with hands-on code | Ongoing |
+| Website Building (personal projects) | Designing and building modern websites with hands-on code | Ongoing |
 | Video Editor & Facebook Ads Runner | Freelance / contract work | 2 months |
 | Sales Manager | Home Decor Furniture, Dhaka | 6 months |
 
