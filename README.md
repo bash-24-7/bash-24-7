@@ -7,11 +7,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/mascot.svg" alt="Mascot of Israk Hossain Emon in a plum hoodie with the digits 0 and 1 as eyes" width="250">
-  <img src="assets/letter-face.svg" alt="Face of Israk Hossain Emon drawn with letters in different colors" width="330">
+  <img src="assets/mascot.svg" alt="Mascot of Israk Hossain Emon in a plum hoodie with the digits 0 and 1 as eyes" width="280">
 </p>
 
-<p align="center"><sub>On the left is me as a mascot, hood up. On the right is my face drawn with letters. The hood is made from the letters in EMON, the face from the word bash, and my eyes are 0 and 1.</sub></p>
+<p align="center"><sub>That is me as a mascot, hood up, with 0 and 1 for eyes and 24/7 on my chest.</sub></p>
 
 <table align="center">
   <tr>
