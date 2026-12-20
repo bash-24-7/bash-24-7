@@ -6,6 +6,13 @@
   <img src="assets/personal-note.svg" alt="Hi, I'm Emon. I build websites, edit video, and I'm learning to protect systems online. Thanks for stopping by my profile!" width="640">
 </p>
 
+<p align="center">
+  <img src="assets/mascot.svg" alt="Mascot of Israk Hossain Emon in a plum hoodie with the digits 0 and 1 as eyes" width="250">
+  <img src="assets/letter-face.svg" alt="Face of Israk Hossain Emon drawn with letters in different colors" width="330">
+</p>
+
+<p align="center"><sub>On the left is me as a mascot, hood up. On the right is my face drawn with letters. The hood is made from the letters in EMON, the face from the word bash, and my eyes are 0 and 1.</sub></p>
+
 <table align="center">
   <tr>
     <td align="center" width="50%">

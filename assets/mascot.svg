@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620" width="600" height="620" role="img" aria-label="Mascot of Israk Hossain Emon in a plum hoodie, with binary digits 0 and 1 for eyes">
+  <ellipse cx="300" cy="578" rx="172" ry="22" fill="#5F374B" opacity="0.35"/>
+  <path d="M112 582 L152 424 Q300 362 448 424 L488 582 Z" fill="#5F374B" stroke="#8C6A5D" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="252" y="486" width="96" height="56" rx="12" fill="none" stroke="#8C6A5D" stroke-width="4"/>
+  <text x="300" y="468" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="27" font-weight="700" fill="#EEE4B1">24/7</text>
+
+  <path d="M300 58 C188 58 118 150 124 262 C128 342 182 412 300 432 C418 412 472 342 476 262 C482 150 412 58 300 58 Z" fill="#430A5D" stroke="#8C6A5D" stroke-width="6" stroke-linejoin="round"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#EEE4B1" opacity="0.65">
+    <text x="142" y="158" transform="rotate(-18 142 158)">01</text>
+    <text x="438" y="172" transform="rotate(16 438 172)">10</text>
+    <text x="146" y="332" transform="rotate(10 146 332)">11</text>
+    <text x="438" y="326" transform="rotate(-12 438 326)">00</text>
+  </g>
+
+  <path d="M300 134 C224 134 179 196 184 272 C189 342 236 388 300 393 C364 388 411 342 416 272 C421 196 376 134 300 134 Z" fill="#33074A" stroke="#8C6A5D" stroke-width="4" stroke-linejoin="round"/>
+
+  <path d="M232 252 Q252 240 272 250" fill="none" stroke="#8C6A5D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M328 250 Q348 240 368 252" fill="none" stroke="#8C6A5D" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="252" cy="288" r="34" fill="#EEE4B1" opacity="0.16"/>
+  <circle cx="348" cy="288" r="34" fill="#EEE4B1" opacity="0.16"/>
+  <text x="252" y="306" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="52" font-weight="700" fill="#EEE4B1">0</text>
+  <text x="348" y="306" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="52" font-weight="700" fill="#EEE4B1">1</text>
+
+  <ellipse cx="222" cy="318" rx="21" ry="12" fill="#8C6A5D"/>
+  <ellipse cx="378" cy="318" rx="21" ry="12" fill="#8C6A5D"/>
+  <path d="M264 328 Q300 354 336 328" fill="none" stroke="#EEE4B1" stroke-width="7" stroke-linecap="round"/>
+
+  <path d="M264 406 L254 472" fill="none" stroke="#EEE4B1" stroke-width="7" stroke-linecap="round"/>
+  <path d="M336 406 L346 472" fill="none" stroke="#EEE4B1" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="254" cy="480" r="8" fill="#EEE4B1"/>
+  <circle cx="346" cy="480" r="8" fill="#EEE4B1"/>
+</svg>
